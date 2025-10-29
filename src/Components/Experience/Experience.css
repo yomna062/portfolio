@@ -1,0 +1,47 @@
+/* 1. Container for the timeline: Creates the main vertical line */
+.timeline {
+    position: relative;
+}
+
+/* ::before creates the thin vertical line down the page */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    /* Position the line 10% from the left edge (adjust as needed for screen size) */
+    left: 10%; 
+    width: 2px; /* Line thickness */
+    background-color: #dee2e6; /* Bootstrap's light gray border color */
+}
+
+/* 2. Style for each item */
+.timeline-item {
+    position: relative;
+    /* Pushing the content over to the right of the line */
+    padding-left: 20%; 
+    margin-bottom: 30px; 
+}
+
+/* 3. Style for the Dot/Badge/Icon */
+.timeline-badge {
+    position: absolute;
+    /* Position it on the vertical line */
+    top: 0;
+    left: 10%; 
+    transform: translateX(-50%); /* For precise horizontal centering on the line */
+    
+    width: 40px; 
+    height: 40px;
+    line-height: 40px; /* Vertically centers the text/icon */
+    border-radius: 50%; /* Makes it a circle */
+    text-align: center;
+    color: white; 
+    font-weight: bold;
+    z-index: 10; /* Ensure the badge is displayed on top of the line */
+}
+
+/* Optional: Adjust card alignment */
+.timeline-content {
+    margin-left: 15px; /* Slight horizontal push for visual spacing */
+}

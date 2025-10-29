@@ -1,0 +1,51 @@
+.sidebar-container {
+  width: 250px;
+  background-color: #fff;
+}
+
+.sidebar-img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+}
+
+/* الروابط */
+.sidebar-link {
+  position: relative;
+  text-decoration: none;
+  color: #222;
+  transition: color 0.3s ease;
+  display: inline-block;
+}
+
+/* الخط المتحرك */
+.sidebar-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+/* تأثير hover */
+.sidebar-link:hover {
+  color: #007bff;
+}
+
+.sidebar-link:hover::after {
+  width: 100%;
+}
+
+/* الصفحة النشطة */
+.sidebar-link.active {
+  color: #007bff;
+}
+
+.sidebar-link.active::after {
+  width: 100%;
+}
